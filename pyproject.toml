@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "agent-trace"
+version = "0.2.0"
+description = "Chrome DevTools for AI Agents — zero-dependency execution tracing SDK with framework integrations"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.10"
+authors = [
+    {name = "AgentTrace Contributors"},
+]
+keywords = ["agent", "observability", "tracing", "debugging", "ai", "llm", "langchain", "openai"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Debuggers",
+]
+
+[project.urls]
+Homepage = "https://github.com/ymstar/AgentTrace"
+Repository = "https://github.com/ymstar/AgentTrace"
+Issues = "https://github.com/ymstar/AgentTrace/issues"
+
+[project.optional-dependencies]
+langchain = ["langchain-core>=0.1.0"]
+openai = ["openai>=1.0.0"]
+all = ["langchain-core>=0.1.0", "openai>=1.0.0"]
+
+[tool.setuptools.packages.find]
+include = ["agent_trace*"]
